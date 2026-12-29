@@ -1,0 +1,4 @@
+Welcome to LED Solitaire! Thirty places, twenty-nine lights, and one hole.
+Jump, jump, and jump again, until a single light is left.
+
+Can you leave just one?
