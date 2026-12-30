@@ -1,4 +1,4 @@
-Welcome to LED Solitaire! Thirty places, twenty-nine lights, and one hole.
-Jump, jump, and jump again, until a single light is left.
+Welcome to LED Solitaire! Fifty-two cards, four suits, and one player.
+Klondike, FreeCell and Spider are on the table.
 
-Can you leave just one?
+Can you bring every card home?

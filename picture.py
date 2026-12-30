@@ -1,9 +1,9 @@
-"""Draws LED Solitaire: the cards. handheld.py draws the original."""
+"""Draws LED Solitaire: the cards."""
 import pygame
 
 from cards import CardPanel
 from game import COLUMN
-from panel import BLACK, RED, YELLOW
+from panel import BLACK, WHITE, YELLOW
 
 
 class Board(CardPanel):
@@ -49,15 +49,19 @@ class Board(CardPanel):
 
 
 def draw_icon(big: pygame.Surface) -> None:
-    pygame.draw.rect(big, (206, 200, 186), (0, 0, 1024, 1024),
+    """Three cards, fanned out, with a spade on the first."""
+    pygame.draw.rect(big, (24, 92, 62), (0, 0, 1024, 1024),
                      border_radius=180)
-    pygame.draw.rect(big, BLACK, (90, 90, 844, 844), border_radius=80)
     board = Board()
     board.brightness = "bright"
-    for x in range(4):
-        for y in range(4):
-            place = (236 + x * 184, 236 + y * 184)
-            if (x, y) == (2, 1):
-                pygame.draw.circle(big, (90, 40, 44), place, 40, 8)
-            else:
-                board.light(big, place, "dot", RED, 50)
+    for angle, suit, middle in ((24, "D", (340, 540)), (0, "H", (512, 500)),
+                                (-24, "S", (684, 540))):
+        card = pygame.Surface((400, 600), pygame.SRCALPHA)
+        pygame.draw.rect(card, WHITE, (0, 0, 400, 600), border_radius=44)
+        pygame.draw.rect(card, BLACK, (0, 0, 400, 600), 14, border_radius=44)
+        board.pip(card, suit, (200, 300), 130,
+                  BLACK if suit == "S" else (206, 30, 40))
+        if suit == "S":                  # no gaps at this size
+            pygame.draw.circle(card, BLACK, (200, 316), 40)
+        turned = pygame.transform.rotozoom(card, angle, 1)
+        big.blit(turned, turned.get_rect(center=middle))

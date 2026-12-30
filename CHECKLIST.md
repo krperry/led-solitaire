@@ -2,8 +2,7 @@
 
 ## Done
 
-- [x] Read the available history and write RESEARCH.md
-- [x] The original, with tests
+- [x] Read the rules and write RESEARCH.md
 - [x] Klondike, FreeCell and Spider, with tests
 - [x] Drawing with lights
 - [x] Sounds, speech and question keys

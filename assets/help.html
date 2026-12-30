@@ -23,50 +23,25 @@ li { margin: .4rem 0; }
 <h2 id="contents">On this page</h2>
 <ul>
 <li><a href="#start">Start</a></li>
-<li><a href="#how-to-play">How to play</a></li>
 <li><a href="#choose-a-game">Choose a game</a></li>
-<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#how-to-play">How to play</a></li>
 <li><a href="#practice">Practice</a></li>
 <li><a href="#settings">Settings</a></li>
 <li><a href="#menus">Menus</a></li>
 <li><a href="#by-ear">Playing LED Solitaire by ear</a></li>
 </ul>
 </nav>
-<p>Grandstand's Electronic Solitaire of about 1980, made again for blind and sighted players. 29 lights jump over each other until one is left. You can play it entirely by ear. Sighted players get the red lights and round buttons of the original. Both play the same game by the same rules.</p>
-<p>The extended games are solitaire with cards: Klondike, FreeCell and Spider.</p>
-<p>Play starts the original. To play the newer games, set Game type in the main menu to extended.</p>
+<p>Solitaire with cards, for blind and sighted players: Klondike, FreeCell and Spider. You can play it entirely by ear. Sighted players see cards made of light on a dark table. Both play the same game by the same rules.</p>
+<p>Play starts Klondike. To play another one, choose Game in the main menu.</p>
+<p>The peg game that was here before is now a game of its own, <a href="https://github.com/krperry/led-peg-jump">LED Peg Jump</a>.</p>
 <h2 id="start">Start</h2>
 <p>On Windows, download the installer from the <a href="https://github.com/krperry/led-solitaire/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
 <p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
 <pre><code>uv run main.py</code></pre>
 <p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
 <p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the game by ear.</p>
-<h2 id="how-to-play">How to play</h2>
-<p>This plays Grandstand's Electronic Solitaire, a peg game of lights from about 1980. There are six columns, A to F, and five rows, 1 to 5. 29 lights are on, and one place is a hole.</p>
-<p>A light jumps over a light beside it, into a hole right behind it. The light in the middle goes out. It can jump up, down, left, right and across the corners. Try to leave a single light.</p>
-<p>Press the letter and the number of a light, in any order. It blinks. Then press an arrow key for the way to jump. Home, Page Up, End and Page Down jump across the corners.</p>
-<p>The clock counts to 99, and then the game is over. With the professional setting it runs twice as fast. You can also turn it off.</p>
-<p>L reads all lights, row by row. H tells the holes. M tells which lights can jump, and T the time and how many lights are left.</p>
-<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">A to F and 1 to 5</th><td>Choose a light</td></tr>
-<tr><th scope="row">Arrow keys</th><td>Jump up, down, left or right</td></tr>
-<tr><th scope="row">Home, Page Up, End, Page Down</th><td>Jump across the corners</td></tr>
-<tr><th scope="row">L</th><td>The lights, row by row</td></tr>
-<tr><th scope="row">H</th><td>The holes</td></tr>
-<tr><th scope="row">M</th><td>The lights that can jump</td></tr>
-<tr><th scope="row">T</th><td>The time, and how many are left</td></tr></tbody></table>
-<p>These keys work in every game:</p>
-<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
-<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
-<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
-<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
-<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
 <h2 id="choose-a-game">Choose a game</h2>
-<p>The main menu has Play, Game type, the game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
-<p>Game type is original or extended.</p>
-<h3 id="the-original-game">The original game</h3>
-<p>Options:</p>
-<ul><li><strong>Clock:</strong> amateur; professional; off. At first amateur. In the original: how fast it counts to 99. Off means that you have all the time.</li></ul>
-<h3 id="the-extended-games">The extended games</h3>
+<p>The main menu has Play, Game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
 <ul><li><strong>Klondike:</strong> the solitaire that most people know</li>
 <li><strong>Klondike, deal of the day:</strong> the same cards for everybody on this day</li>
 <li><strong>FreeCell:</strong> all cards are open, and four cells help</li>
@@ -78,7 +53,7 @@ li { margin: .4rem 0; }
 <li><strong>Undo:</strong> on or off. At first on. Can you take moves back?</li>
 <li><strong>Hints:</strong> on or off. At first off. Does I tell a move?</li>
 <li><strong>Practice:</strong> Klondike with help; FreeCell with help; Spider with help.</li></ul>
-<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<h2 id="how-to-play">How to play</h2>
 <h3 id="klondike">Klondike</h3>
 <p>Bring all cards home: four piles, one for each suit, from ace to king.</p>
 <p>There are seven columns. The last card of each is open. In the columns you may put a card on one that is one higher and of the other color: a red 6 on a black 7. An empty column takes only a king. When you take the last open card away, the next one is uncovered.</p>
@@ -123,14 +98,20 @@ li { margin: .4rem 0; }
 <p>Without a card in hand, F sends the last card of this pile home. E sends everything home that can go.</p>
 <p>O reads all columns, H this pile, S what is home and how many moves you made, and L the moves you can see. U takes a move back, I gives a hint, and X deals the same cards again. Undo and hints can be turned off in the options.</p>
 <p>The keys are the same as above.</p>
+<p>These keys work in every game:</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
 <h2 id="practice">Practice</h2>
-<p>Practice is in Options, when Game type is extended.</p>
+<p>Practice is in Options.</p>
 <ul><li><strong>Klondike with help:</strong> undo and hints are on</li>
 <li><strong>FreeCell with help:</strong> undo and hints are on</li>
 <li><strong>Spider with help:</strong> undo and hints are on</li></ul>
 <h2 id="settings">Settings</h2>
 <p>The game remembers your choices and high scores in <code>%APPDATA%\LED Solitaire</code>.</p>
-<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech. Then it plays like the handheld.</li>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech.</li>
 <li>Game sounds: on or off. These are all the other sounds in a game.</li>
 <li>Announcements: full, short or off</li>
 <li>Speakers: stereo or mono</li>
@@ -145,21 +126,16 @@ li { margin: .4rem 0; }
 <h2 id="by-ear">Playing LED Solitaire by ear</h2>
 <p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
 <h3 id="the-first-game-by-ear">The first game by ear</h3>
-<ol><li>Choose Play. You hear where the hole is. All other places have a light.</li>
-<li>Press H for the holes and M for the lights that can jump.</li>
-<li>Choose a light with its letter and number, for example C and 1. You hear which ways it can jump.</li>
-<li>Press an arrow key for the way. Home, Page Up, End and Page Down jump across the corners.</li>
-<li>Turn the clock off in the options if you want all the time in the world.</li></ol>
+<ol><li>Choose Play. You hear the seven columns: how many cards are covered, and the open ones.</li>
+<li>Press L for the moves you can see.</li>
+<li>Press the number of a column. Enter takes the last card. For more cards, go up with Up Arrow first.</li>
+<li>Press the number of another column to put the cards down there, or F to send a card home.</li>
+<li>Press D to draw from the stock, and W to go to the drawn card.</li></ol>
 <p>F1 tells you what to do at any time.</p>
-<p>In the card games, the number keys go to a column. O reads all columns. Press Enter to take cards, then the number of another column to put them down.</p>
+<p>O reads all columns again, and S tells what is home.</p>
 <h3 id="the-sounds">The sounds</h3>
 <p>Learn the sounds, in Help, plays each of them. Sound quiz tests you.</p>
-<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">A button</th><td>A short high beep</td></tr>
-<tr><th scope="row">A light is chosen</th><td>Two rising beeps</td></tr>
-<tr><th scope="row">A light jumps</th><td>A sound that slides up</td></tr>
-<tr><th scope="row">A mistake</th><td>A low buzz</td></tr>
-<tr><th scope="row">One light is left, or you win</th><td>Six rising notes</td></tr>
-<tr><th scope="row">The game is over</th><td>Four falling notes</td></tr>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">You win</th><td>Six rising notes</td></tr>
 <tr><th scope="row">You take cards</th><td>A short slide up</td></tr>
 <tr><th scope="row">Cards are put down</th><td>A short tap</td></tr>
 <tr><th scope="row">A card goes home</th><td>A bell, higher for higher cards</td></tr>

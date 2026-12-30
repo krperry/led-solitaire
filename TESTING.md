@@ -4,7 +4,6 @@
 
     uv run pytest
 
-- `tests/test_classic.py`: the original, with a whole solution
 - `tests/test_game.py`: deals, moves, undo and covered cards
 - `tests/test_shell.py`, `tests/test_menu.py` and
   `tests/test_sound_switches.py`: menus, settings, speech, stopping, high
@@ -16,8 +15,6 @@ files, its sound device and its speech libraries.
 
 ## What the tests of this game cover
 
-- Jumps in all directions, mistakes, the clock, and a whole game down to one
-  light
 - The deals, the same cards for the same seed, and that no card gets lost
 - Runs, colors, empty columns, free cells, draw three and limited passes
 - Undo back to the first move

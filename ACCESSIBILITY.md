@@ -6,18 +6,18 @@ other, and playing by ear is not an easier game.
 
 ## The first game by ear
 
-1. Choose Play. You hear where the hole is. All other places have a light.
-2. Press H for the holes and M for the lights that can jump.
-3. Choose a light with its letter and number, for example C and 1. You hear
-   which ways it can jump.
-4. Press an arrow key for the way. Home, Page Up, End and Page Down jump
-   across the corners.
-5. Turn the clock off in the options if you want all the time in the world.
+1. Choose Play. You hear the seven columns: how many cards are covered, and
+   the open ones.
+2. Press L for the moves you can see.
+3. Press the number of a column. Enter takes the last card. For more cards,
+   go up with Up Arrow first.
+4. Press the number of another column to put the cards down there, or F to
+   send a card home.
+5. Press D to draw from the stock, and W to go to the drawn card.
 
 F1 tells you what to do at any time.
 
-In the card games, the number keys go to a column. O reads all columns. Press
-Enter to take cards, then the number of another column to put them down.
+O reads all columns again, and S tells what is home.
 
 ## The sounds
 
@@ -25,12 +25,7 @@ Learn the sounds, in Help, plays each of them. Sound quiz tests you.
 
 | What it is | What you hear |
 |---|---|
-| A button | A short high beep |
-| A light is chosen | Two rising beeps |
-| A light jumps | A sound that slides up |
-| A mistake | A low buzz |
-| One light is left, or you win | Six rising notes |
-| The game is over | Four falling notes |
+| You win | Six rising notes |
 | You take cards | A short slide up |
 | Cards are put down | A short tap |
 | A card goes home | A bell, higher for higher cards |

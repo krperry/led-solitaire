@@ -5,8 +5,6 @@ everything else.
 
 | File | Job |
 |---|---|
-| `classic.py` | the rules of the original, with no sound, picture or keys |
-| `handheld.py` | its keys, words, sounds and picture |
 | `game.py` | the rules of Klondike, FreeCell and Spider |
 | `tables.py` | their keys, words and sounds |
 | `main.py` | the menus, options and high scores |

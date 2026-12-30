@@ -253,7 +253,6 @@ def test_quiz_answers(app):
 
 def test_stopping_freezes_the_game_and_going_on_goes_on(app):
     app.try_out()
-    assert app.busy()
     app.key(pygame.K_ESCAPE)
     assert app.page == "Game menu"
     before = app.game.ticks
@@ -264,10 +263,13 @@ def test_stopping_freezes_the_game_and_going_on_goes_on(app):
     assert app.game.ticks > before
 
 
-def test_losing_the_window_stops_the_game(app):
+def test_losing_the_window_changes_nothing(app):
+    """Cards wait for the player, so there is nothing to stop."""
     app.try_out()
+    before = app.now.columns_text()
     app.handle(pygame.event.Event(pygame.WINDOWFOCUSLOST))
-    assert app.page == "Game menu"
+    assert not app.busy() and app.page == "game"
+    assert app.now.columns_text() == before
 
 
 def test_a_muted_group_does_not_stop_the_game(app):
@@ -281,8 +283,9 @@ def test_a_muted_group_does_not_stop_the_game(app):
     assert all(app.volume(group) == 0 for group in app.CHANNELS)
 
 
-def test_speech_in_play_makes_the_game_softer_for_a_moment(app):
+def test_speech_makes_a_busy_game_softer_for_a_moment(app, monkeypatch):
     app.try_out()
+    monkeypatch.setattr(app, "busy", lambda: True)
     group = list(app.CHANNELS)[0]
     app.set_levels()
     loud = app.channels[group].get_volume()
@@ -302,13 +305,13 @@ def test_reader_keys_and_repeats_are_left_alone(app):
     assert pygame.key.get_repeat() == (0, 0)
 
 
-def test_f1_says_what_to_do_and_stops_play(app, monkeypatch):
+def test_f1_says_what_to_do_and_leaves_the_cards(app, monkeypatch):
     opened = []
     monkeypatch.setattr(shell.webbrowser, "open",
                         lambda url: opened.append(url) or True)
     app.try_out()
     app.key(pygame.K_F1)
-    assert app.page == "Game menu" and app.tip and "F1 again" in app.spoken[-1]
+    assert app.page == "game" and app.tip and "F1 again" in app.spoken[-1]
     app.draw()
     app.key(pygame.K_F1)
     assert opened and opened[0].endswith("help.html")

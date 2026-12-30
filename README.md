@@ -1,14 +1,13 @@
 # LED Solitaire
 
-Grandstand's Electronic Solitaire of about 1980, made again for blind and
-sighted players. 29 lights jump over each other until one is left. You can
-play it entirely by ear. Sighted players get the red lights and round buttons
-of the original. Both play the same game by the same rules.
+Solitaire with cards, for blind and sighted players: Klondike, FreeCell and
+Spider. You can play it entirely by ear. Sighted players see cards made of
+light on a dark table. Both play the same game by the same rules.
 
-The extended games are solitaire with cards: Klondike, FreeCell and Spider.
+Play starts Klondike. To play another one, choose Game in the main menu.
 
-Play starts the original. To play the newer games, set Game type in the main
-menu to extended.
+The peg game that was here before is now a game of its own, [LED Peg
+Jump](https://github.com/krperry/led-peg-jump).
 
 ## Start
 
@@ -28,63 +27,10 @@ Windows speech if there is none.
 New to the game? Open Help, then Learn the sounds.
 [ACCESSIBILITY.md](ACCESSIBILITY.md) teaches the game by ear.
 
-## How to play
-
-This plays Grandstand's Electronic Solitaire, a peg game of lights from about
-1980. There are six columns, A to F, and five rows, 1 to 5. 29 lights are on,
-and one place is a hole.
-
-A light jumps over a light beside it, into a hole right behind it. The light
-in the middle goes out. It can jump up, down, left, right and across the
-corners. Try to leave a single light.
-
-Press the letter and the number of a light, in any order. It blinks. Then
-press an arrow key for the way to jump. Home, Page Up, End and Page Down jump
-across the corners.
-
-The clock counts to 99, and then the game is over. With the professional
-setting it runs twice as fast. You can also turn it off.
-
-L reads all lights, row by row. H tells the holes. M tells which lights can
-jump, and T the time and how many lights are left.
-
-| Key | What it does |
-|---|---|
-| A to F and 1 to 5 | Choose a light |
-| Arrow keys | Jump up, down, left or right |
-| Home, Page Up, End, Page Down | Jump across the corners |
-| L | The lights, row by row |
-| H | The holes |
-| M | The lights that can jump |
-| T | The time, and how many are left |
-
-These keys work in every game:
-
-| Key | What it does |
-|---|---|
-| R | What happened last |
-| Backspace | The last message again |
-| F1 | What to do now. Press it again for the full help page. |
-| Escape | Stop the game and open the game menu |
-
-The question keys never change the game. The mouse can press the keys and
-cards in the picture, but is never needed.
-
 ## Choose a game
 
-The main menu has Play, Game type, the game, Options, High scores, Settings
-and Help. The game remembers what you chose, also the next time you start it.
-
-Game type is original or extended.
-
-### The original game
-
-Options:
-
-- **Clock:** amateur; professional; off. At first amateur. In the original:
-  how fast it counts to 99. Off means that you have all the time.
-
-### The extended games
+The main menu has Play, Game, Options, High scores, Settings and Help. The
+game remembers what you chose, also the next time you start it.
 
 - **Klondike:** the solitaire that most people know
 - **Klondike, deal of the day:** the same cards for everybody on this day
@@ -101,7 +47,7 @@ Options:
 - **Hints:** on or off. At first off. Does I tell a move?
 - **Practice:** Klondike with help; FreeCell with help; Spider with help.
 
-## How to play the extended games
+## How to play
 
 ### Klondike
 
@@ -208,9 +154,21 @@ the same cards again. Undo and hints can be turned off in the options.
 
 The keys are the same as above.
 
+These keys work in every game:
+
+| Key | What it does |
+|---|---|
+| R | What happened last |
+| Backspace | The last message again |
+| F1 | What to do now. Press it again for the full help page. |
+| Escape | Stop the game and open the game menu |
+
+The question keys never change the game. The mouse can press the keys and
+cards in the picture, but is never needed.
+
 ## Practice
 
-Practice is in Options, when Game type is extended.
+Practice is in Options.
 
 - **Klondike with help:** undo and hints are on
 - **FreeCell with help:** undo and hints are on
@@ -221,7 +179,7 @@ Practice is in Options, when Game type is extended.
 The game remembers your choices and high scores in `%APPDATA%\LED Solitaire`.
 
 - Sounds for blind players: on or off. When off, a game has only the game
-  sounds and no speech. Then it plays like the handheld.
+  sounds and no speech.
 - Game sounds: on or off. These are all the other sounds in a game.
 - Announcements: full, short or off
 - Speakers: stereo or mono
@@ -274,9 +232,8 @@ on Linux and macOS, but that has not been tried.
 
 ## Files
 
-- `classic.py`: the rules of the original, with no sound, picture or keys
-- `handheld.py`: its keys, words, sounds and picture
-- `game.py`: the rules of Klondike, FreeCell and Spider
+- `game.py`: the rules of Klondike, FreeCell and Spider, with no sound,
+  picture or keys
 - `tables.py`: their keys, words and sounds
 - `main.py`: the menus, options and high scores
 - `cards.py`: cards: the deck, their names and how they look
@@ -303,6 +260,3 @@ and [LED Football](https://github.com/krperry/mattal-football).
 The installer also contains Python, pygame-ce (LGPL), numpy,
 accessible_output2 and other libraries under their own licenses. Their texts
 are in the `licenses` folder where the game is installed.
-
-This is a fan-made game. It is not connected with Grandstand, and contains no
-part of its programs, manuals, recordings or artwork.

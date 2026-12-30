@@ -1,13 +1,10 @@
-# LED Solitaire: jump until one light is left, by ear
+# LED Solitaire: Klondike, FreeCell and Spider
 
-In about 1980 Grandstand made peg solitaire with 30 red lights and a clock.
-You can now play it by ear. LED Solitaire is a free Windows game.
-
-It also has the solitaire games with cards, and you can hear every pile.
+LED Solitaire is a free Windows game with three kinds of solitaire. You can
+hear every pile, and sighted players see cards made of light.
 
 It has:
 
-- The peg game of lights, with its clock and all eight directions
 - Klondike, drawing one or three, with a deal of the day
 - FreeCell and Spider with one, two or four suits
 - Undo, hints and the same deal again
@@ -22,6 +19,3 @@ welcome.
 
 Read the instructions and report problems at
 [github.com/krperry/led-solitaire](https://github.com/krperry/led-solitaire).
-
-This is a fan-made game. It is not connected with Grandstand, and contains no
-part of its programs, manuals, recordings or artwork.

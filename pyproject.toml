@@ -1,7 +1,7 @@
 [project]
 name = "led-solitaire"
 version = "1.0.0"
-description = "Grandstand's peg solitaire of lights, with Klondike, FreeCell and Spider, for blind and sighted players"
+description = "Klondike, FreeCell and Spider solitaire with cards of light, for blind and sighted players"
 license = "MIT"
 requires-python = ">=3.10"
 dependencies = [
