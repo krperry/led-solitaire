@@ -174,6 +174,51 @@ Practice is in Options.
 - **FreeCell with help:** undo and hints are on
 - **Spider with help:** undo and hints are on
 
+## Game controller
+
+A game controller works as soon as you connect it. You never need one. The
+names are those of an Xbox controller. On a PlayStation controller, A is
+Cross, B is Circle, X is Square and Y is Triangle.
+
+### Klondike, FreeCell, Spider
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Go through the piles. |
+| Directional pad or left stick, up and down | Go through the cards of a pile. |
+| A | Take cards, or put them down. |
+| B | Let go of the cards. |
+| X | Draw from the stock. |
+| Y | Undo. |
+| Left bumper | Send this card home. |
+| Right bumper | Send home all cards that can go. |
+| Left trigger | All columns. |
+| Right trigger | This pile. |
+| Right stick, left and right | Choose a character. Press the stick to type it. Go to a column, or put cards there. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Go to the waste; The moves you can see; Home, moves and stock; Hint; The same deal again. |
+
+### In every game
+
+| Control | What it does |
+| --- | --- |
+| Start | Stop the game and open the game menu, or go on. |
+| Back | What to do now. Press it again for the full help page. |
+| Press the left stick | The last message again. |
+
+### In the menus
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Up and down choose a line. Hold it to go on. Left goes back. |
+| A | Choose the line. |
+| B | Go back. |
+| X | The last message again. |
+| Left and right bumper | The first and the last line. |
+| Back | Help. |
+
+The controller vibrates with what happens in the game, if it can. Controller
+vibration, in Settings, turns that on or off for all LED games.
+
 ## Settings
 
 The game remembers your choices and high scores in `%APPDATA%\LED Solitaire`.
@@ -235,6 +280,8 @@ on Linux and macOS, but that has not been tried.
 - `game.py`: the rules of Klondike, FreeCell and Spider, with no sound,
   picture or keys
 - `tables.py`: their keys, words and sounds
+- `gamepad.py` and `gamepad_keys.py`: game controllers, the same in all LED
+  games
 - `main.py`: the menus, options and high scores
 - `cards.py`: cards: the deck, their names and how they look
 - `tablesounds.py`: sounds that several games share
