@@ -17,7 +17,7 @@ other, and playing by ear is not an easier game.
 
 F1 tells you what to do at any time.
 
-O reads all columns again, and S tells what is home.
+G reads all columns again, and S tells what is home.
 
 ## The sounds
 
@@ -47,8 +47,8 @@ been tried with a Monarch or any other device.
 
 The game speaks through JAWS, NVDA or another running screen reader, or else
 Windows speech. Settings, then Announcements, has full, short and off. Off
-keeps what you must act on. Backspace says the last message again, and R tells
-what happened before it.
+keeps what you must act on. Backspace or Grave, the key above Tab, says the
+last message again, and R tells what happened before it.
 
 ## If something is wrong
 

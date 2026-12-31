@@ -72,7 +72,7 @@ home, put them down at once. Delete lets go.
 Without a card in hand, F sends the last card of this pile home. E sends
 everything home that can go.
 
-O reads all columns, H this pile, S what is home and how many moves you made,
+G reads all columns, H this pile, S what is home and how many moves you made,
 and L the moves you can see. U takes a move back, I gives a hint, and X deals
 the same cards again. Undo and hints can be turned off in the options.
 
@@ -87,7 +87,7 @@ the same cards again. Undo and hints can be turned off in the options.
 | F | Send this card home |
 | E | Send home all cards that can go |
 | Delete | Let go of the cards |
-| O | All columns |
+| G | All columns |
 | H | This pile |
 | L | The moves you can see |
 | S | Home, moves and stock |
@@ -119,7 +119,7 @@ home, put them down at once. Delete lets go.
 Without a card in hand, F sends the last card of this pile home. E sends
 everything home that can go.
 
-O reads all columns, H this pile, S what is home and how many moves you made,
+G reads all columns, H this pile, S what is home and how many moves you made,
 and L the moves you can see. U takes a move back, I gives a hint, and X deals
 the same cards again. Undo and hints can be turned off in the options.
 
@@ -148,7 +148,7 @@ home, put them down at once. Delete lets go.
 Without a card in hand, F sends the last card of this pile home. E sends
 everything home that can go.
 
-O reads all columns, H this pile, S what is home and how many moves you made,
+G reads all columns, H this pile, S what is home and how many moves you made,
 and L the moves you can see. U takes a move back, I gives a hint, and X deals
 the same cards again. Undo and hints can be turned off in the options.
 
@@ -159,7 +159,7 @@ These keys work in every game:
 | Key | What it does |
 |---|---|
 | R | What happened last |
-| Backspace | The last message again |
+| Backspace, or Grave (`) | The last message again |
 | F1 | What to do now. Press it again for the full help page. |
 | Escape | Stop the game and open the game menu |
 

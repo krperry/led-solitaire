@@ -310,6 +310,10 @@ def test_options(app):
     app.key(pygame.K_d)
     app.key(pygame.K_u)
     assert "off" in app.spoken[-1] and len(app.game.one(WASTE).cards) == 3
+    app.key(pygame.K_g)
+    assert app.spoken[-1] == app.now.columns_text()
+    app.key(pygame.K_o)
+    assert app.spoken[-1] == app.now.columns_text()
     app.key(pygame.K_i)
     assert "off" in app.spoken[-1]
 

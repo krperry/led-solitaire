@@ -1,6 +1,6 @@
 [project]
 name = "led-solitaire"
-version = "1.1.0"
+version = "1.2.0"
 description = "Klondike, FreeCell and Spider solitaire with cards of light, for blind and sighted players"
 license = "MIT"
 requires-python = ">=3.10"
